@@ -1,0 +1,5 @@
+2026-12-28 17:45:02,836 - INFO - Iniciando organização em C:\Users\Admin\AppData\Local\Temp\organizer-teste | filtro=todos | dry_run=True | arquivos=2
+2026-12-28 17:45:08,167 - INFO - Iniciando organização em C:\Users\Admin\AppData\Local\Temp\organizer-teste | filtro=pdf | dry_run=True | arquivos=1
+2026-12-28 17:46:02,238 - INFO - Iniciando organização em C:\Users\Admin\AppData\Local\Temp\organizer-teste | filtro=todos | dry_run=False | arquivos=2
+2026-12-28 17:46:02,242 - INFO - Movido: C:\Users\Admin\AppData\Local\Temp\organizer-teste\doc.pdf -> C:\Users\Admin\AppData\Local\Temp\organizer-teste\pdf\doc.pdf
+2026-12-28 17:46:02,243 - INFO - Movido: C:\Users\Admin\AppData\Local\Temp\organizer-teste\notas.txt -> C:\Users\Admin\AppData\Local\Temp\organizer-teste\txt\notas.txt
